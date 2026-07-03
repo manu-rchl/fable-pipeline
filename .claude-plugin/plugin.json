@@ -1,0 +1,10 @@
+{
+  "name": "fable-pipeline",
+  "description": "Token-efficient multi-agent build pipeline for Claude Code. Explore, plan, implement in parallel worktrees, merge, verify, review, PR. Cheap models scout, strong model reviews.",
+  "version": "0.1.0",
+  "author": { "name": "Manuel Rocholl" },
+  "homepage": "https://github.com/manu-rchl/fable-pipeline",
+  "repository": "https://github.com/manu-rchl/fable-pipeline",
+  "license": "MIT",
+  "keywords": ["pipeline", "subagents", "worktree", "orchestration", "21st.dev", "fable"]
+}

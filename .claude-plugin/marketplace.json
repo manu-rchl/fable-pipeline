@@ -1,0 +1,14 @@
+{
+  "name": "fable-pipeline",
+  "owner": {
+    "name": "Manuel Rocholl",
+    "url": "https://github.com/manu-rchl"
+  },
+  "plugins": [
+    {
+      "name": "fable-pipeline",
+      "source": "./",
+      "description": "Multi-agent build pipeline: interview, explore (Sonnet), plan (Fable), implement in parallel worktrees (Fable + 21st.dev), merge, verify, review (Opus), PR."
+    }
+  ]
+}
